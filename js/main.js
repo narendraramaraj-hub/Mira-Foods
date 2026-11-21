@@ -37,7 +37,7 @@
     try { localStorage.setItem(CONSENT_KEY, value); } catch (e) { /* storage blocked: ask again next visit */ }
   }
   function loadAnalytics() {
-    // TODO: add your analytics snippet here (e.g. a privacy-friendly tool or GA4),
+    // Add an analytics snippet here (e.g. a privacy-friendly tool or GA4),
     // and list its cookies in the table on cookies.html. Do not load it anywhere else.
   }
   function showBanner() { if (banner) banner.hidden = false; }
@@ -86,7 +86,7 @@
   });
 
   /* 4. Contact form
-     TODO: connect the form to a form service or your email (e.g. Formspree, Netlify Forms)
+     Connect the form to a form service or your email (e.g. Formspree, Netlify Forms)
      by setting its action attribute. Until then it shows a friendly message instead of sending. */
   var form = document.getElementById("contact-form");
   if (form && !form.getAttribute("action")) {
