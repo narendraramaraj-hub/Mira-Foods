@@ -202,7 +202,7 @@ a:hover { color: var(--ink); }
 .hero--mira .eyebrow { color: var(--sand); }
 .hero--mira .wrap { align-items: center; }
 .hero-logos {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem;
 }
 .hero-logos a {
   display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: var(--radius);
@@ -210,7 +210,6 @@ a:hover { color: var(--ink); }
   transition: transform 0.2s ease; text-decoration: none;
 }
 .hero-logos a:hover { transform: translateY(-4px); }
-.hero-logos a:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: auto; }
 .hero-logos img { max-height: 5.5rem; width: auto; }
 @media (min-width: 60em) { .hero--mira { padding: 6rem 0; } }
 
@@ -278,8 +277,6 @@ a.brand-card:hover { transform: translateY(-4px); color: var(--ink); }
 .c-chaico-bg { --c: linear-gradient(160deg, #fbe2d4, #f3b08f); }
 .c-little-india-bg { --c: linear-gradient(160deg, #eef0fb, #f6d7a8); }
 .c-ora-bg { --c: #111; }
-.c-coming-bg { --c: repeating-linear-gradient(135deg, var(--cream-2) 0 14px, var(--sand-light) 14px 28px); }
-.wordmark { font-family: var(--font-head); font-size: 2.2rem; font-weight: 700; color: var(--ink); }
 
 .pill {
   display: inline-block; width: fit-content; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em;

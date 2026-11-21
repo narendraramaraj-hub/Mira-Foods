@@ -1,6 +1,6 @@
 # Mira Foods
 
-Website for Mira Foods, a UK supplier of natural, plant-rich food and drink brands from the USA, India, Taiwan and the UK.
+Website for Mira Foods, a UK supplier of natural, plant-rich food and drink brands from India, Sri Lanka and the UK.
 
 ## Pages
 
@@ -25,7 +25,7 @@ The header, brand bar and footer are repeated in each page, so a change to the m
 
 - Mira Foods colours from the brand guidelines: Deep Forest Green `#2D4030` and Warm Sand `#CBB292`.
 - Each brand page takes its own accent colour from a class on `<body>`: `theme-chaico`, `theme-little-india`, `theme-ora`.
-- To add a brand (for example from Taiwan), copy a brand page, add a `.theme-*` block in `styles.css`, and add the page to the brand bar, footer and `brands.html`.
+- To add a brand, copy a brand page, add a `.theme-*` block in `styles.css`, and add the page to the brand bar, footer and `brands.html`.
 
 ## Still to confirm before launch
 
@@ -37,7 +37,6 @@ The site no longer shows on-page placeholder notes. These details are still outs
 - Social media links, an og:image and canonical URL, and the official Mira Foods logo files.
 - Photos: founder or team, products on a shelf, warehouse or delivery, a cup of Greenish Ora tea, a hyCane lifestyle shot, and pack photos for Little India rice and Greenish Ora teas.
 - Stockists, supermarket listings and online shop links for Where to Buy, plus trade case sizes and storage for ChaiCo, hyCane and Greenish Ora, the samples policy, minimum order and delivery terms.
-- Taiwan brands and partners.
 - Label checks: ChaiCo and hyCane ingredients, allergens and per-100 ml values; nutrition and allergens for the coming-soon chais; caffeine figures for hyCane Energy; Greenish Ora brewing times; GB novel food conditions for chia.
 - Certificates: number, holder, scope and expiry for every certification shown, and official Little India logos (the current badges are plain text).
 - Permissions: distribution agreements and trademark wording with each brand owner, and permission to use the ChaiCo and hyCane catalogue pack images.

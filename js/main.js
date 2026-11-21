@@ -94,7 +94,7 @@
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }
       var out = document.getElementById("form-status");
-      if (out) out.textContent = "Thank you. Our contact form is not live yet, so please email us at the address on this page.";
+      if (out) out.textContent = "Thank you. Our contact form is not live yet, so please check back soon.";
     });
   }
 })();
