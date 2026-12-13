@@ -30,7 +30,6 @@
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-.theme-chaico { --brand: #db5c2d; --brand-deep: #a63d16; --hero-a: #f8d2bf; --hero-b: #ef9a74; }
 .theme-little-india   { --brand: #2e3192; --brand-deep: #2e3192; --hero-a: #e6e7f8; --hero-b: #f2c27e; }
 .theme-ora    { --brand: #b8862b; --brand-deep: #7a5a17; --hero-a: #eef0dc; --hero-b: #c8d59a; }
 
@@ -202,7 +201,7 @@ a:hover { color: var(--ink); }
 .hero--mira .eyebrow { color: var(--sand); }
 .hero--mira .wrap { align-items: center; }
 .hero-logos {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem;
 }
 .hero-logos a {
   display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: var(--radius);
@@ -274,7 +273,6 @@ a.brand-card:hover { transform: translateY(-4px); color: var(--ink); }
 .brand-card__body h3 { margin: 0; }
 .brand-card__body p { margin: 0; color: var(--ink-soft); }
 .brand-card__more { margin-top: auto; padding-top: 0.5rem; font-weight: 700; color: var(--green); }
-.c-chaico-bg { --c: linear-gradient(160deg, #fbe2d4, #f3b08f); }
 .c-little-india-bg { --c: linear-gradient(160deg, #eef0fb, #f6d7a8); }
 .c-ora-bg { --c: #111; }
 
